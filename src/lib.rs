@@ -803,6 +803,7 @@ impl CompilerOptions {
 	option!(VulkanUseEntryPointName, vulkan_use_entry_point_name(enable: bool));
 	option!(GLSLForceScalarLayout, glsl_force_scalar_layout(enable: bool));
 	option!(EmitSpirvDirectly, emit_spirv_directly(enable: bool));
+	option!(BindlessSpaceIndex, bindless_space_index(index: i32));
 
 	// Debugging
 	option!(NoCodeGen, no_code_gen(enable: bool));
